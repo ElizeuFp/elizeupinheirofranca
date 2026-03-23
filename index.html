@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Elizeu</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Menu de navegação fixo -->
+    <nav>
+        <div class="container">
+            <h1>Elizeu Pinheiro França</h1>
+            <ul>
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <!-- Botão para alternar tema claro/escuro -->
+            <button id="theme-toggle" aria-label="Alternar tema">🌓</button>
+        </div>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- Sobre mim -->
+        <section id="sobre">
+            <div class="container">
+                <h2>Sobre mim</h2>
+                <p>Meu nome é Elizeu Pinheiro França, sou Analista de Sistemas e apaixonado por tecnologia, com foco especial em desenvolvimento web. Minha jornada na programação começou há alguns anos, e desde então venho buscando unir criatividade e funcionalidade em cada projeto que desenvolvo.
+
+Atualmente, estou cursando Ensino Superior na UNINTER (2024-2026), o que tem me proporcionado uma base sólida para evoluir ainda mais na área. Além disso, já realizei cursos complementares em Python (do básico ao avançado) e Banco de Dados, ampliando meu conhecimento em ferramentas essenciais para o desenvolvimento de sistemas.
+
+Tenho inglês em nível básico e estou sempre em busca de evoluir também nesse idioma para ampliar minhas oportunidades. Nos momentos livres, gosto de me desconectar um pouco da tecnologia e me dedicar à música: toco violão e canto, além de valorizar bons encontros com amigos. Para mim, equilibrar a vida profissional com momentos de lazer é fundamental para manter a criatividade sempre em dia.
+
+</p>
+                <p>Nos momentos livres, gosto de tocar violão e cantar, e sair com os amigos.</p>
+                <p>Minha jornada na programação começou já fazem alguns anos, e desde então venho aprendendo e criando projetos que unem criatividade e funcionalidade.</p>
+                <img src="imagens/WhatsApp Image 2026-03-22 at 21.52.48.jpeg" alt="Minha foto" class="profile-pic">
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao">
+            <div class="container">
+                <h2>Formação</h2>
+                <ul>
+                    <li><strong>Curso Superior</strong> - UNINTER (2024 - 2026)</li>
+                    <li><strong>Idiomas</strong> - Português (nativo), Inglês (básico).</li>
+                    <li><strong>Cursos Complementares</strong> - [Python do básico ao avançado], [Banco de dados].</li>
+                </ul>
+            </div>
+        </section>
+
+
+
+        <!-- Seção Contato com formulário -->
+        <section id="contato">
+            <div class="container">
+                <h2>Contato</h2>
+                <form id="form-contato">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+                </form>
+                <div id="form-mensagem" class="mensagem"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 [Elizeu Pinheiro França]. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
